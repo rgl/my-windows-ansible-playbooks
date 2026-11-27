@@ -568,29 +568,33 @@
   chocolatey.chocolatey.win_chocolatey:
     # see https://community.chocolatey.org/packages/autoruns
     # see https://learn.microsoft.com/en-us/sysinternals/downloads/autoruns
-    # NB setting the version is moot because the upstream is not versioned.
+    # NB setting the version (and verifying the checksum) is moot because the upstream is not versioned.
     name: autoruns
+    ignore_checksums: true
 
 - name: Install Process Explorer
   chocolatey.chocolatey.win_chocolatey:
     # see https://community.chocolatey.org/packages/procexp
     # see https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer
-    # NB setting the version is moot because the upstream is not versioned.
+    # NB setting the version (and verifying the checksum) is moot because the upstream is not versioned.
     name: procexp
+    ignore_checksums: true
 
 - name: Install Process Monitor
   chocolatey.chocolatey.win_chocolatey:
     # see https://community.chocolatey.org/packages/procmon
     # see https://learn.microsoft.com/en-us/sysinternals/downloads/procmon
-    # NB setting the version is moot because the upstream is not versioned.
+    # NB setting the version (and verifying the checksum) is moot because the upstream is not versioned.
     name: procmon
+    ignore_checksums: true
 
 - name: Install WinObj
   chocolatey.chocolatey.win_chocolatey:
     # see https://community.chocolatey.org/packages/winobj
     # see https://learn.microsoft.com/en-us/sysinternals/downloads/winobj
-    # NB setting the version is moot because the upstream is not versioned.
+    # NB setting the version (and verifying the checksum) is moot because the upstream is not versioned.
     name: winobj
+    ignore_checksums: true
 
 - name: Install Dependencies
   chocolatey.chocolatey.win_chocolatey:
