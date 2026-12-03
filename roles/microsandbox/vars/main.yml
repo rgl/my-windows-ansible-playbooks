@@ -1,0 +1,3 @@
+# see https://github.com/superradcompany/microsandbox/releases
+# renovate: datasource=github-releases depName=superradcompany/microsandbox
+microsandbox_version: '0.8.4'

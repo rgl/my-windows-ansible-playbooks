@@ -1,0 +1,15 @@
+- name: Install Hypervisor Platform
+  block:
+    - name: Install Hypervisor Platform
+      ansible.windows.win_optional_feature:
+        name: HypervisorPlatform
+      register: microsandbox_whp_win_optional_feature
+    - name: Reboot
+      when: microsandbox_whp_win_optional_feature.reboot_required
+      ansible.windows.win_reboot:
+
+- name: Install microsandbox
+  ansible.windows.win_powershell:
+    script: "{{ lookup('file', 'install-microsandbox.ps1') }}"
+    parameters:
+      version: '{{ microsandbox_version }}'
