@@ -1,0 +1,5 @@
+- name: Install hbom
+  ansible.windows.win_powershell:
+    script: "{{ lookup('file', 'install-hbom.ps1') }}"
+    parameters:
+      version: '{{ hbom_version }}'

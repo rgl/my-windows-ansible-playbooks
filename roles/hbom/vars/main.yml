@@ -1,0 +1,4 @@
+# see https://github.com/cdxgen/cdxgen/releases
+# see https://github.com/cdxgen/cdx-hbom
+# renovate: datasource=github-releases depName=cdxgen/cdxgen
+hbom_version: '13.9.0'
