@@ -13,7 +13,7 @@ $binaryPath = "$installPath\msb.exe"
 $binaryShimPath = "$env:ChocolateyInstall\bin\msb.exe"
 
 # bail when its already installed.
-# e.g. msb 0.8.4
+# e.g. msb 0.8.5
 if ((Test-Path $binaryShimPath) -and ((&$binaryShimPath --version) -match '^msb ([^ ]+)')) {
     $actualVersionValue = $Matches[1]
     if ($actualVersionValue -eq $version) {
