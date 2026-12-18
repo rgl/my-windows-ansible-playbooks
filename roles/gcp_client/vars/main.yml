@@ -1,4 +1,4 @@
 # see https://docs.cloud.google.com/sdk/docs/install-sdk
 # see https://cloud.google.com/sdk/docs/downloads-versioned-archives#installation_instructions
 # renovate: datasource=github-tags depName=GoogleCloudPlatform/cloud-sdk-docker
-gcp_client_gcloud_version: '596.0.0'
+gcp_client_gcloud_version: '596.0.1'
