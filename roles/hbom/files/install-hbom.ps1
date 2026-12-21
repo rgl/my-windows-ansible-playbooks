@@ -14,7 +14,7 @@ $binaryPath = "$env:ChocolateyInstall\bin\hbom.exe"
 
 # bail when its already installed.
 if (Test-Path $binaryPath) {
-    # e.g. CycloneDX Generator 13.10.1
+    # e.g. CycloneDX Generator 13.11.0
     &$binaryPath --version | ForEach-Object {
         if ($_ -match 'CycloneDX Generator ([0-9\.]+)') {
             $actualVersion = $Matches[1]
