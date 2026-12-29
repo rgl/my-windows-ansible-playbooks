@@ -18,7 +18,7 @@ gitea_version='28.5.0'
 # see https://hub.docker.com/r/renovate/renovate/tags
 # see https://github.com/renovatebot/renovate/releases
 # renovate: datasource=docker depName=renovate/renovate
-renovate_version='45.45.2'
+renovate_version='45.57.2'
 
 # clean.
 echo 'Deleting existing Gitea...'
