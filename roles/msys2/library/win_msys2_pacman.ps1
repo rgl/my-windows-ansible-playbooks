@@ -65,7 +65,7 @@ function pacman {
 $names = $module.Params.name
 
 # pacman --query --info netcat
-# Name            : gnu-netcat
+# Name            : openbsd-netcat
 # Provides        : netcat
 # ...
 $actualNames = pacman --query --quiet
