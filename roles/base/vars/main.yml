@@ -73,7 +73,7 @@ base_cpu_z_version: '3.2.1'
 
 # see https://community.chocolatey.org/packages/hwmonitor
 # renovate: datasource=nuget:chocolatey depName=hwmonitor
-base_hwmonitor_version: '1.67.0'
+base_hwmonitor_version: '1.69.0'
 
 # see https://community.chocolatey.org/packages/windirstat
 # renovate: datasource=nuget:chocolatey depName=windirstat
