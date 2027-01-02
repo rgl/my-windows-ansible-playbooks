@@ -77,7 +77,7 @@ base_hwmonitor_version: '1.69.0'
 
 # see https://community.chocolatey.org/packages/windirstat
 # renovate: datasource=nuget:chocolatey depName=windirstat
-base_windirstat_version: '2.9.3'
+base_windirstat_version: '2.10.9'
 
 # see https://community.chocolatey.org/packages/dependencies
 # see https://github.com/lucasg/Dependencies/releases
